@@ -1,0 +1,9 @@
+*.safetensors
+*.ckpt
+*.pt
+*.bin
+models/
+results/
+__pycache__/
+*.pyc
+.env

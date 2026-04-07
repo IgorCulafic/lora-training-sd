@@ -1,0 +1,14 @@
+POSITIVE:
+(masterpiece,best quality,absurdres,lineart:1),original design,1boy,(technology:1.4),Engineer,(decorated:1.5),(glowing:1.4),blue eyes,white clothing,black hair,dramatic lighting,goatee,25yo,(Engineer:1.2),in a workshop,(funny:1.3)
+
+NEGATIVE:
+easynegative,verybadimagenegative_v1.3,bad-hands-5,(text,words,signature,watermark,:1.3),(greyscale:1.2),futuristic,armor
+
+SEED: 3372287738
+DIMENSIONS: 512x512
+
+Notes:
+- Seed is static to eliminate randomness as a variable across sampler/strength comparisons
+- LoRA strength tested from 0.1 to 1.0 in 0.1 increments
+- Style cutoff observed at strength 0.5-0.6 across all samplers
+- Steps tested: 20, 30, 40, 50
